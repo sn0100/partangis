@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#f8f9fa">
+    <title>Happy Birthday Tiara!</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-clouds"></div>
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- ============ STAGE 1: COVER ============ -->
+    <div id="coverStage" class="stage active">
+        <svg class="bunting bunting-left" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 10 L200 40" stroke="#dcdcdc" stroke-width="1.5"/>
+            <polygon points="20,12 50,15 35,45" fill="#F4A698"/>
+            <polygon points="60,17 90,20 75,50" fill="#D98A7D"/>
+            <polygon points="100,23 130,26 115,56" fill="#F5E6D3"/>
+            <polygon points="140,28 170,31 155,61" fill="#A3C4DB"/>
+        </svg>
+        <svg class="bunting bunting-right" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 40 L200 10" stroke="#dcdcdc" stroke-width="1.5"/>
+            <polygon points="30,15 0,12 15,45" fill="#A3C4DB"/>
+            <polygon points="70,20 40,17 55,50" fill="#F5E6D3"/>
+            <polygon points="110,26 80,23 95,56" fill="#D98A7D"/>
+            <polygon points="150,31 120,28 135,61" fill="#F4A698"/>
+        </svg>
+
+        <div class="content-wrapper">
+            <header class="hero-title">
+                <h1 class="title-top">HAPPY</h1>
+                <h1 class="title-bottom">BIRTHDAY</h1>
+                <h2 class="name-script">Tiara!</h2>
+            </header>
+
+            <div class="polaroid-container">
+                <svg class="sparkle sparkle-left" viewBox="0 0 50 50" fill="none"><path d="M25 0 L30 20 L50 25 L30 30 L25 50 L20 30 L0 25 L20 20 Z" fill="#F4A698"/></svg>
+                <svg class="sparkle sparkle-right" viewBox="0 0 50 50" fill="none"><path d="M25 0 L30 20 L50 25 L30 30 L25 50 L20 30 L0 25 L20 20 Z" fill="#F5E6D3"/></svg>
+                <div class="polaroid">
+                    <div class="pin"></div>
+                    <img src="assets/images/tiara.jpg" alt="Foto Tiara" class="main-photo">
+                </div>
+            </div>
+
+            <p class="closing-text">Wish You All The Best</p>
+            <button id="openBtn" class="action-btn">Buka Ucapan & Pesan</button>
+        </div>
+
+        <svg class="balloons balloons-left" viewBox="0 0 150 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M40 120 Q30 160 20 200" stroke="#dcdcdc" stroke-width="1.5" fill="none"/>
+            <path d="M70 110 Q80 150 85 200" stroke="#dcdcdc" stroke-width="1.5" fill="none"/>
+            <path d="M100 100 Q120 140 130 200" stroke="#dcdcdc" stroke-width="1.5" fill="none"/>
+            <ellipse cx="40" cy="70" rx="30" ry="45" fill="#F4A698"/><path d="M40 115 L35 125 L45 125 Z" fill="#F4A698"/><path d="M25 50 Q35 60 30 85" stroke="#fff" stroke-opacity="0.4" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <ellipse cx="80" cy="60" rx="35" ry="50" fill="#D8B4E2"/><path d="M80 110 L75 120 L85 120 Z" fill="#D8B4E2"/><path d="M60 40 Q75 50 65 80" stroke="#fff" stroke-opacity="0.4" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <ellipse cx="120" cy="50" rx="30" ry="45" fill="#F4A698"/><path d="M120 95 L115 105 L125 105 Z" fill="#F4A698"/><path d="M105 30 Q115 40 110 65" stroke="#fff" stroke-opacity="0.4" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+        <svg class="balloons balloons-right" viewBox="0 0 150 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M30 120 Q20 160 10 200" stroke="#dcdcdc" stroke-width="1.5" fill="none"/>
+            <path d="M70 110 Q75 150 80 200" stroke="#dcdcdc" stroke-width="1.5" fill="none"/>
+            <path d="M110 100 Q120 140 130 200" stroke="#dcdcdc" stroke-width="1.5" fill="none"/>
+            <ellipse cx="30" cy="70" rx="30" ry="45" fill="#F4A698"/><path d="M30 115 L25 125 L35 125 Z" fill="#F4A698"/><path d="M15 50 Q25 60 20 85" stroke="#fff" stroke-opacity="0.4" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <ellipse cx="70" cy="60" rx="35" ry="50" fill="#A3C4DB"/><path d="M70 110 L65 120 L75 120 Z" fill="#A3C4DB"/><path d="M50 40 Q65 50 55 80" stroke="#fff" stroke-opacity="0.4" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <ellipse cx="110" cy="50" rx="30" ry="45" fill="#D8B4E2"/><path d="M110 95 L105 105 L115 105 Z" fill="#D8B4E2"/><path d="M95 30 Q105 40 100 65" stroke="#fff" stroke-opacity="0.4" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+    </div>
+
+    <!-- ============ STAGE 2: CONTENT ============ -->
+    <div id="contentStage" class="stage content-stage">
+        <div class="content-scroll">
+
+            <header class="content-header">
+                <span class="mini-label">— Sebuah Pesan Spesial —</span>
+                <h2 class="content-title">Untuk Tiara Fitri Damayanti</h2>
+                <p class="content-subtitle">Dari seseorang yang selalu Uhkhuk... Uhummmm..</p>
+            </header>
+
+            <section class="wish-section">
+                <p class="wish-text">Selamat ulang tahun, Sengg. 🎂</p>
+                <p class="wish-text">Hari yang istimewa dilahirkan nya bidadari kecil ku yang sangat berharga bagiku. Semoga hari ini dipenuhi tawa kecil, senyum  manismu, dan orang-orang yang benar-benar peduli padamu. Semoga di usia yang baru ini, langkahmu selalu dimudahkan, rezekimu dilapangkan, dan hatimu selalu dipenuhi ketenangan.</p>
+                <p class="wish-text">Kamu tidak perlu terburu-buru menjadi apa pun. Nikmati saja prosesnya. Teruslah bersinar dengan caramu sendiri, sekecil apa pun itu.</p>
+            </section>
+
+            <!-- ============ GALERI DIPERBARUI (4 FOTO) ============ -->
+            <section class="gallery-section">
+                <h3 class="section-heading">Kenangan Kecil</h3>
+                <p class="section-hint">Ketuk foto untuk melihat pesan di baliknya ✨</p>
+                <div class="photo-gallery">
+                    <!-- Foto 1 -->
+                    <div class="gallery-card" data-caption="Senyum yang selalu bikin suasana jadi lebih hangat. Jangan pernah kehilangan ini ya!">
+                        <div class="gallery-inner">
+                            <div class="gallery-front"><img src="assets/images/tiara1.jpg" alt="Kenangan 1" onerror="this.parentElement.classList.add('img-error')"></div>
+                            <div class="gallery-back"><span class="caption-text"></span></div>
+                        </div>
+                        <span class="polaroid-tape"></span>
+                    </div>
+                    <!-- Foto 2 -->
+                    <div class="gallery-card" data-caption="Aku suka caramu menyampaikan sesuatu. Hingga waktupun takterasa sudah berlalu!">
+                        <div class="gallery-inner">
+                            <div class="gallery-front"><img src="assets/images/tiara2.jpg" alt="Kenangan 2" onerror="this.parentElement.classList.add('img-error')"></div>
+                            <div class="gallery-back"><span class="caption-text"></span></div>
+                        </div>
+                        <span class="polaroid-tape"></span>
+                    </div>
+                    <!-- Foto 3 (Baru) -->
+                    <div class="gallery-card" data-caption="Setiap momen bersamamu selalu punya cerita tersendiri. Terima kasih sudah hadir!">
+                        <div class="gallery-inner">
+                            <div class="gallery-front"><img src="assets/images/tiara3.jpg" alt="Kenangan 3" onerror="this.parentElement.classList.add('img-error')"></div>
+                            <div class="gallery-back"><span class="caption-text"></span></div>
+                        </div>
+                        <span class="polaroid-tape"></span>
+                    </div>
+                    <!-- Foto 4 (Baru) -->
+                    <div class="gallery-card" data-caption="Tetaplah jadi dirimu yang ceria. Aku selalu suka melihatmu bahagia seperti ini.">
+                        <div class="gallery-inner">
+                            <div class="gallery-front"><img src="assets/images/tiara4.jpg" alt="Kenangan 4" onerror="this.parentElement.classList.add('img-error')"></div>
+                            <div class="gallery-back"><span class="caption-text"></span></div>
+                        </div>
+                        <span class="polaroid-tape"></span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="confession-section">
+                <div id="confessionLock" class="confession-lock">
+                    <p class="lock-hint">Ada satu lagi nih sengg, Siap ya....!</p>
+                    <button id="openConfessionBtn" class="action-btn confession-btn">Ini Rahasia Ber 2💌</button>
+                </div>
+
+                <div id="confessionContent" class="confession-content">
+                    <div class="confession-card">
+                        <svg class="confession-sparkle" viewBox="0 0 50 50" fill="none"><path d="M25 0 L30 20 L50 25 L30 30 L25 50 L20 30 L0 25 L20 20 Z" fill="#F4A698"/></svg>
+                        <div class="typewriter-lines" id="typewriterLines"></div>
+                    </div>
+
+                    <div id="proposalSection" class="proposal-section">
+                        <div class="proposal-card">
+                            <h3 class="proposal-question">Tiara, mau nggak kamu jadi bagian dari hari-hariku?</h3>
+                            <p class="proposal-sub">Aku serius. Dan aku ingin dengar jawaban jujurmu. Hari ini udah lama aku tunggu.</p>
+                            <div class="proposal-buttons" id="proposalButtons">
+                                <button id="btnGamau" class="choice-btn btn-gamau">Belum Waktunya 🙈</button>
+                                <button id="btnMau" class="choice-btn btn-mau">Mau Bangett 💖</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="reasonForm" class="reason-form">
+                        <div class="reason-card">
+                            <h3 class="reason-title">Yeay! 🎉 Makasih, Senggggggg.....</h3>
+                            <p class="reason-sub">Boleh cerita sedikit? Apa yang bikin kamu mau? Aku ingin tahu alasannya, dan sejak kapan. <em>(Nggak ada jawaban yang salah, kok.)</em></p>
+                            <form id="theForm" novalidate>
+                                <label class="form-label" for="reasonInput">1. Apa alasan kamu menerima? ✨</label>
+                                <textarea id="reasonInput" class="form-textarea" rows="3" placeholder="Ceritain Semua ya sengg..." required></textarea>
+
+                                <label class="form-label" for="sinceInput">2. Sejak kapan kamu suka / tertarik? 📅</label>
+                                <input id="sinceInput" class="form-input" type="text" placeholder="Jangan Ada Yang lupa ya Sengg..." required>
+
+                                <label class="form-label" for="likeInput">3. Yang paling kamu suka Dan Gasuka  dari aku? 💖</label>
+                                <textarea id="likeInput" class="form-textarea" rows="3" placeholder="Jangan Boong Sengg..." required></textarea>
+
+                                <button type="submit" id="submitBtn" class="action-btn submit-btn">Kik Sini Sengg.. 💌</button>
+                                <p class="form-warning" id="formWarning" style="display:none;">Isi dulu semua kolom ya, biar lengkap 🤍</p>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- ============ HASIL / REKAP + PANDUAN ============ -->
+                    <div id="resultSection" class="result-section">
+                        <div class="result-card">
+                            <div class="result-success-badge">✅ Laporan Sayng Berhasil Dibuat!</div>
+                            <h3 class="result-title">Rekap Sayang 🤍</h3>
+                            <p class="result-sub">Gambar Laporan  <strong>otomatis terunduh</strong> ke galeri HP-mu. Sekarang ikuti langkah mudah di bawah ini ya 👇</p>
+
+                            <div class="result-image-wrapper">
+                                <canvas id="resultCanvas" width="720" height="1000"></canvas>
+                            </div>
+
+                            <!-- ============ PANDUAN LANGKAH DEMI LANGKAH ============ -->
+                            <div class="guide-box">
+                                <h4 class="guide-title">📖 Cara Mengirim ke Leo</h4>
+                                <ol class="guide-steps">
+                                    <li>
+                                        <span class="step-num">1</span>
+                                        <span class="step-text">Tekan tombol hijau <strong>"Buka WhatsApp Sengg..."</strong> di bawah. Chat ke Leo akan terbuka dengan pesan yang sudah terisi otomatis. JANGAN CRANG!</span>
+                                    </li>
+                                    <li>
+                                        <span class="step-num">2</span>
+                                        <span class="step-text">Di dalam chat WhatsApp, ketuk ikon <strong>📎 (klip kertas)</strong> atau <strong>📷 (kamera)</strong> di pojok kiri bawah kolom pesan.</span>
+                                    </li>
+                                    <li>
+                                        <span class="step-num">3</span>
+                                        <span class="step-text">Pilih <strong>"Galeri"</strong> atau <strong>"Dokumen"</strong>, lalu cari gambar bernama <em>"Rekap-Perasaan-Tiara-..."</em> (gambar yang baru saja terunduh).</span>
+                                    </li>
+                                    <li>
+                                        <span class="step-num">4</span>
+                                        <span class="step-text">Ketuk gambar tersebut, lalu tekan tombol <strong>Kirim (➤)</strong>. Selesai! 🎉</span>
+                                    </li>
+                                </ol>
+                                <p class="guide-note">💡 <strong>Tenang:</strong> Kalau gambar belum muncul di galeri, buka aplikasi <em>"File Manager"</em> → folder <em>"Download"</em>. Gambarnya ada di sana.</p>
+                            </div>
+
+                            <div class="result-actions">
+                                <a id="waLink" class="action-btn wa-btn" href="#" target="_blank" rel="noopener">
+                                    💬 Buka WhatsApp & Kirim ke Leo
+                                </a>
+                                <button id="downloadBtn" class="action-btn secondary-btn">⬇️ Unduh Ulang Gambar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <div class="bottom-nav">
+                <button id="backBtn" class="action-btn secondary-btn">Kembali ke Cover</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ AUDIO ELEMENTS ============ -->
+    <audio id="bgmUltah" src="assets/audio/ultah.mp3" loop></audio>
+    <audio id="bgmStarla" src="assets/audio/starla.mp3" loop></audio>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
