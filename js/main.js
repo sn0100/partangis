@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
     backBtn.addEventListener('click', () => switchStage(contentStage, coverStage));
 
     /* ============================================================
-       2. FLIP GALLERY CARDS (OTOMATIS UNTUK 4 FOTO)
+       2. FLIP GALLERY CARDS (OTOMATIS SEMUA FOTO)
        ============================================================ */
     document.querySelectorAll('.gallery-card').forEach(card => {
         const caption = card.getAttribute('data-caption') || '';
@@ -157,7 +157,7 @@ document.addEventListener('DOMContentLoaded', () => {
     openConfessionBtn.addEventListener('click', startTypewriter);
 
     /* ============================================================
-       4. TOMBOL "GAMAU" 
+       4. TOMBOL "GAMAU" YANG SUPER TENGIL
        ============================================================ */
     const btnGamau = document.getElementById('btnGamau');
     const btnMau = document.getElementById('btnMau');
@@ -301,7 +301,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const W = canvas.width;
         const H = canvas.height;
 
-        const tiaraImg = await loadImage('assets/images/tiara.jpg');
+        const tiaraImg = await loadImage('assets/images/tiara7.jpg'); // Foto di Rekap pakai tiara7 (sama seperti cover)
 
         const bgGrad = ctx.createLinearGradient(0, 0, W, H);
         bgGrad.addColorStop(0, '#fff7f4');
