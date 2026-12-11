@@ -101,6 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const confessionLines = [
        { text: "Aku tak ingin hari ini menjelma beban, cukup resapi pelan-pelan, tanpa tergesa, biar setiap barisnya jatuh ringan di dada, laksana angin senja yang menyapa tanpa menuntut jawaban.", type: "normal" },
+{ text: "Aku tak ingin hari ini menjelma beban, cukup resapi pelan-pelan, tanpa tergesa, biar setiap barisnya jatuh ringan di dada, laksana angin senja yang menyapa tanpa menuntut jawaban.", type: "normal" },
 { text: "Aku cuma ingin jujur, sebab rasa ini tak lagi sudi bersembunyi di balik sunyi, saat hati sudah terlalu letih berpura-pura tak peduli.", type: "normal" },
 { text: "Aku suka caramu merangkai cerita, menyukai senyummu yang meneduhkan, caramu tetap bertahan meski rintik air mata jatuh tanpa suara, dan caramu utuh menjadi dirimu sendiri.", type: "normal" },
 { text: "Jika kelak ada lelah yang terlalu berat kau pikul seorang diri, aku di sini—menjadi ruang teduh yang mendengar tanpa menghakimi, menjaga tiap kisahmu dengan tulus.", type: "normal" },
