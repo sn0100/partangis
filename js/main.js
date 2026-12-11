@@ -100,11 +100,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const proposalSection = document.getElementById('proposalSection');
 
     const confessionLines = [
-        { text: "Aku nggak mau bikin hari ini jadi berat. Jadi cukup baca pelan-pelan ya.", type: "normal" },
-        { text: "Aku cuma ingin jujur, kalau kayak nya perasaan gabisa boong lagi.", type: "normal" },
-        { text: "Aku suka caramu bercerita. Aku juga menyukai senyumanmu, caramu serius tapi nangis, dan caramu jadi diri sendiri.", type: "normal" },
-        { text: "Kalau suatu hari kamu mau cerita , aku ada, aku peduli denganmu.", type: "normal" },
-        { text: "Nggak ada paksaan, nggak ada tuntutan. Aku hanya ingin kamu tahu, bahwa ada seseorang yang benar-benar berharap kamu bahagia.", type: "normal" },
+        { text: "Aku tak ingin hari ini menjelma jadi beban, cukup respi pelan-pelan, tanpa tergesa-gesa, biar setiap barisnya jatuh ringan didada, seperti angin sore yang tak menuntut jawaban.", type: "normal" },
+       { text: "Aku cuma ingin jujur, seolah rasa tak lagi sudi bersembunyi, sebab hati ini sudah terlalu lelah berpura-pura tak peduli.", type: "normal" },
+{ text: "Aku suka caramu bercerita, menyukai senyumanmu yang menenangkan, caramu tetap tegar meski air mata sempat jatuh diam-diam, dan caramu utuh menjadi dirimu sendiri.", type: "normal" },
+{ text: "Jika kelak ada lelah yang ingin kau tumpahkan, aku di sini—mendengar tanpa menghakimi, menjaga ruang untuk ceritamu dengan tulus.", type: "normal" },
+{ text: "Tanpa paksa, tanpa menuntut balasan, cukup kau tahu di suatu sudut hari, ada seseorang yang sungguh-sungguh mendoakan bahagiamu.", type: "normal" },
         { text: "Selamat ulang tahun, Sengg... Naolongan roaku jo partangisss....", type: "highlight" }
     ];
 
