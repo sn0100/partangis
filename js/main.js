@@ -100,12 +100,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const proposalSection = document.getElementById('proposalSection');
 
     const confessionLines = [
-        { text: "Aku tak ingin hari ini menjelma jadi beban, cukup respi pelan-pelan, tanpa tergesa-gesa, biar setiap barisnya jatuh ringan didada, seperti angin sore yang tak menuntut jawaban.", type: "normal" },
-       { text: "Aku cuma ingin jujur, seolah rasa tak lagi sudi bersembunyi, sebab hati ini sudah terlalu lelah berpura-pura tak peduli.", type: "normal" },
-{ text: "Aku suka caramu bercerita, menyukai senyumanmu yang menenangkan, caramu tetap tegar meski air mata sempat jatuh diam-diam, dan caramu utuh menjadi dirimu sendiri.", type: "normal" },
-{ text: "Jika kelak ada lelah yang ingin kau tumpahkan, aku di sini—mendengar tanpa menghakimi, menjaga ruang untuk ceritamu dengan tulus.", type: "normal" },
-{ text: "Tanpa paksa, tanpa menuntut balasan, cukup kau tahu di suatu sudut hari, ada seseorang yang sungguh-sungguh mendoakan bahagiamu.", type: "normal" },
-        { text: "Selamat ulang tahun, Sengg... Naolongan roaku jo partangisss....", type: "highlight" }
+       { text: "Aku tak ingin hari ini menjelma beban, cukup resapi pelan-pelan, tanpa tergesa, biar setiap barisnya jatuh ringan di dada, laksana angin senja yang menyapa tanpa menuntut jawaban.", type: "normal" },
+{ text: "Aku cuma ingin jujur, sebab rasa ini tak lagi sudi bersembunyi di balik sunyi, saat hati sudah terlalu letih berpura-pura tak peduli.", type: "normal" },
+{ text: "Aku suka caramu merangkai cerita, menyukai senyummu yang meneduhkan, caramu tetap bertahan meski rintik air mata jatuh tanpa suara, dan caramu utuh menjadi dirimu sendiri.", type: "normal" },
+{ text: "Jika kelak ada lelah yang terlalu berat kau pikul seorang diri, aku di sini—menjadi ruang teduh yang mendengar tanpa menghakimi, menjaga tiap kisahmu dengan tulus.", type: "normal" },
+{ text: "Tanpa paksa, tanpa seutas pun tuntutan, cukup kau tahu di suatu sudut waktu, ada seseorang yang diam-diam memeluk bahagiamu dalam doa.", type: "normal" },
+{ text: "Melangkahlah pelan-pelan meniti tiap hari, karena ke mana pun arah angin membawamu pergi, teduh yang tak bersuara akan selalu setia menjaga di sisimu.", type: "normal" },
+{ text: "Sungguh, ada kagum yang tumbuh diam-diam melihat caramu bertahan dan tetap lembut di tengah dunia yang tak selalu ramah—bagiku, keberadaanmu saja sudah menjadi hal indah yang patut disyukuri.", type: "normal" },
+        { text: "Selamat ulang tahun, Sengg... Naolongan roaku tuho....", type: "highlight" }
     ];
 
     let typingStarted = false;
